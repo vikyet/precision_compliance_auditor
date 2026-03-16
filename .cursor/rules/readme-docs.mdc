@@ -1,0 +1,14 @@
+---
+description: Keep README.md updated with architecture, system design, and complex logic; use Mermaid diagrams where helpful. Create README.md if missing.
+alwaysApply: true
+---
+
+# README and documentation
+
+- **Always update `README.md`** when you add or change architecture, system design, or non-trivial logic. Document the “what” and “why,” not only the “how” in code.
+- **Create `README.md`** at the project root if it does not exist, then keep it in sync with the above.
+- **Use Mermaid diagrams** wherever they clarify flow, components, or data:
+  - High-level architecture (e.g. `flowchart LR` or `flowchart TB` for components and data flow).
+  - Sequence or process flows (e.g. `sequenceDiagram`, `flowchart` with subgraphs).
+  - State or pipeline steps when they are non-obvious.
+- Keep README sections concise: overview, architecture (with diagram), main components, setup/run, and any design decisions or trade-offs.

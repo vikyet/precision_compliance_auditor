@@ -1,0 +1,12 @@
+# Environment and secrets
+.env
+
+# Qdrant data
+qdrant_data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env.local
